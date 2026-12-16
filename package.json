@@ -56,7 +56,8 @@
     "version:set": "node scripts/sync-version.js --set"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@modelcontextprotocol/sdk": "^1.31.0",
+    "hono": "^4.12.18",
     "zod": "^3.23.0"
   },
   "devDependencies": {
